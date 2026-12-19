@@ -63,7 +63,7 @@ The global **log management market** is estimated at **$4.09 billion to $4.35 bi
 
 ## 🛠️ Open-Source GitHub Projects
 
-*Sorted by GitHub Stars (descending). Click any star badge to view the repository's stargazers.*
+*Sorted by GitHub_Stars (descending). Click any Stars_Badge to view the repository's stargazers.*
 
 - **[ClickHouse](https://github.com/ClickHouse/ClickHouse)** [![Stars](https://img.shields.io/github/stars/ClickHouse/ClickHouse?style=social&color=white)](https://github.com/ClickHouse/ClickHouse/stargazers)  
   Blazing-fast open-source columnar database serving as the underlying high-ingestion storage engine behind modern wide-event and serverless log platforms (Axiom, Logtail, HyperDX, SigNoz).
@@ -154,7 +154,7 @@ The global **log management market** is estimated at **$4.09 billion to $4.35 bi
 ## 🤝 How to Contribute
 
 1. Fork this repository.
-2. Add your tool/project in the appropriate section (alphabetical or by star count / company size).
+2. Add your tool/project in the appropriate section (alphabetical or by Stars_Count / company size).
 3. Ensure descriptions are concise, factual, and link to official documentation or GitHub repositories.
 4. Open a Pull Request!
 
@@ -179,4 +179,4 @@ Thank you for exploring **Awesome Edge & Serverless Logging**! If you found this
 
 ## ⚖️ Disclaimer
 
-Pricing, free tier limits, company valuations, and GitHub star counts are accurate as of December 2026 and are subject to change. Always verify current terms on each vendor's official website.
+Pricing, free tier limits, company valuations, and GitHub Stars_Counts are accurate as of December 2026 and are subject to change. Always verify current terms on each vendor's official website.
